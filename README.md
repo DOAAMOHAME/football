@@ -1,25 +1,28 @@
 # football 
-The goal of this project:
+# Bundesliga Analysis with PySpark
 
+Analysis of German Bundesliga data using PySpark on Databricks.
 
-• who are winner of the d1 in germany
+## Questions answered
 
-• which teams have been relegated in the past 10 years 
+1. Who won the Bundesliga (D1) in Germany
+2. Which teams were relegated in the past 10 years
+3. Which season was the most competitive
+4. What is the best month to watch
 
-• which the season was the most competitive 
+## How it works
 
-• what is the best month to watch
+- The dataset is loaded into Databricks cloud storage.
+- A working directory is created and its path is shown.
+- The data is read and analysed with PySpark DataFrames.
 
+## Dataset
 
-preparing the enviroment
+[Write the dataset name, the seasons it covers, and where you got it]
 
-• need load dataset on databricks
+## How to run
 
-• create directory
-
-• show path
-
-• work on pyspark
-
-
+1. Upload the dataset to Databricks and note the path.
+2. Open the notebook and set the dataset path.
+3. Run the cells in order.
 
