@@ -1,19 +1,17 @@
-# # Bundesliga Analysis with PySpark
-
-Analysis of German Bundesliga match data using PySpark on Databricks.
+# Bundesliga Analysis with PySpark
 
 ## What it does
 
-Builds a league table for each Bundesliga season from 2000 to 2010, and returns the champion of each season.
+Finds the champion of the German Bundesliga for every season from 2000 to 2010.
 
 ## How it works
 
-- The dataset is loaded into Databricks cloud storage.
-- A working directory is created and its path is shown.
-- Matches are filtered to the German first division (Div = D1).
-- Home and away records are aggregated separately per team and season: wins, losses, draws and goals.
-- The two are joined into one league table with goals scored, goals against, goal difference and win percentage.
-- Each season is ranked by win percentage, then goal difference, and the top team is returned.
+- The match file is uploaded to Databricks storage.
+- Only the German first division is kept, seasons 2000 to 2010.
+- Every match is marked as a home win, an away win or a draw.
+- Each team's home record and away record are counted separately: wins, losses, draws and goals.
+- The two are joined into one table per season, with goals scored, goals against, goal difference, win percentage and points.
+- Each season is sorted by points, then goal difference, and the top team is the champion.
 
 ## Dataset
 
@@ -21,4 +19,4 @@ German Bundesliga match results, seasons 2000 to 2010.
 
 ## What I would add next
 
-The original plan also asked which teams were relegated, which season was the most competitive, and which month had the best football. Those are not built yet. They would sit on the same league table: rank the bottom teams for relegation, measure the points gap between first and second for competitiveness, and average goals per match by month.
+Which teams finished at the bottom of each season, which season had the closest race at the top, and which month had the most goals per match.
